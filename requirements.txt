@@ -1,0 +1,5 @@
+paho_mqtt==2.1.0
+pymysql==1.2.0
+pytest==9.1.1
+PyYAML==6.0.3
+Requests==2.34.2
